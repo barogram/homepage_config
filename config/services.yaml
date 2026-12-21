@@ -95,7 +95,7 @@
         server: 10.0.1.2
 
     - MoviePilot:
-        icon: https://cdn.jsdelivr.net/gh/astralwaveorg/icons@main/favicon/movie_pilot.png
+        icon: https://cdn.jsdelivr.net/gh/barogram/icons@main/favicon/movie_pilot.png
         href: https://mp.homehub.stream:8443/
         description: MoviePilot 媒体管理平台
         siteMonitor: https://mp.homehub.stream:8443/
@@ -132,14 +132,14 @@
         server: 10.0.1.2
 
     - qBittorrent（订阅）:
-        icon: https://cdn.jsdelivr.net/gh/astralwaveorg/icons@main/favicon/icons/qbittorrent.ico
+        icon: https://cdn.jsdelivr.net/gh/barogram/icons@main/favicon/icons/qbittorrent.ico
         href: https://down.homehub.stream:8443/
         description: qBittorrent 订阅下载节点
         siteMonitor: https://down.homehub.stream:8443/
         server: 10.0.1.2
 
     - qBittorrent（刷流）:
-        icon: https://cdn.jsdelivr.net/gh/astralwaveorg/icons@main/favicon/icons/qbittorrent.ico
+        icon: https://cdn.jsdelivr.net/gh/barogram/icons@main/favicon/icons/qbittorrent.ico
         href: https://flux.homehub.stream:8443/
         description: 刷流专用高速客户端
         siteMonitor: https://flux.homehub.stream:8443/
